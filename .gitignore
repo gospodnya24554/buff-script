@@ -1,0 +1,26 @@
+# Профили браузера (Chromium данные, куки, сессии)
+mangabuff_profile/
+profiles/
+
+# Конфиг с личными настройками (создай свой из config.yaml.example)
+конфиг/
+config.yaml
+
+# Логи
+*.txt
+*.log
+bot_log*
+
+# Рантайм состояния
+*.jsonl
+*.json
+.bot.lock
+
+# Python кэш
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Прочее
+*.bak
